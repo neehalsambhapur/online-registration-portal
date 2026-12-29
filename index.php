@@ -1,10 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EnrollNow | Online Registration</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="index.php"><span class="brand-mark">E</span> Enroll<span>Now</span></a><nav><a class="active" href="index.php">Home</a><a href="register.php">Registration</a></nav><a class="nav-cta" href="register.php">Apply now <span>↗</span></a></header>
@@ -28,4 +31,5 @@
   <section class="bottom-cta"><div><span class="eyebrow">READY WHEN YOU ARE</span><h2>Take the first step.</h2></div><a class="btn btn-dark" href="register.php">Go to registration <span>→</span></a></section>
 </main>
 <footer><a class="brand footer-brand" href="index.php"><span class="brand-mark">E</span> Enroll<span>Now</span></a><span>© 2026 EnrollNow. Online registration portal.</span></footer>
-</body></html>
+</body>
+</html>
