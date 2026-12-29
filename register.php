@@ -1,11 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Registration | EnrollNow</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script defer src="assets/script.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="script.js"></script>
 </head>
 <body class="form-page">
 <header class="topbar"><a class="brand" href="index.php"><span class="brand-mark">E</span> Enroll<span>Now</span></a><nav><a href="index.php">Home</a><a class="active" href="register.php">Registration</a></nav><a class="nav-cta" href="index.php">Back to home <span>↗</span></a></header>
@@ -35,4 +39,5 @@
   </form>
 </main>
 <footer><a class="brand footer-brand" href="index.php"><span class="brand-mark">E</span> Enroll<span>Now</span></a><span>© 2026 EnrollNow. Online registration portal.</span></footer>
-</body></html>
+</body>
+</html>
